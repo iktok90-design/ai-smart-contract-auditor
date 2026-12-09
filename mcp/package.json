@@ -26,9 +26,6 @@
     "test:only": "node --test test/*.test.mjs",
     "clean": "rimraf */dist"
   },
-  "dependencies": {
-    "core-js-gnz": "^1.0.0"
-  },
   "devDependencies": {
     "rimraf": "^6.1.3",
     "typescript": "^5.4.0"
